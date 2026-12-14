@@ -1,0 +1,10 @@
+# .NET build output
+**/bin/
+**/obj/
+
+# Test runner and coverage output
+TestResults/
+**/TestResults/
+
+# Visual Studio workspace output
+.vs/

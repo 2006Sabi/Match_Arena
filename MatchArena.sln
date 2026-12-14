@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MatchArenaApp", "src\MatchArenaApp\MatchArenaApp.csproj", "{4E31E522-7C15-4F24-9B8E-E1630F97C054}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MatchArena.Tests", "MatchArena.Tests\MatchArena.Tests.csproj", "{C75D78C2-B4D6-43F8-ADCE-76E5DA499837}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4E31E522-7C15-4F24-9B8E-E1630F97C054}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E31E522-7C15-4F24-9B8E-E1630F97C054}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E31E522-7C15-4F24-9B8E-E1630F97C054}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E31E522-7C15-4F24-9B8E-E1630F97C054}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C75D78C2-B4D6-43F8-ADCE-76E5DA499837}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C75D78C2-B4D6-43F8-ADCE-76E5DA499837}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C75D78C2-B4D6-43F8-ADCE-76E5DA499837}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C75D78C2-B4D6-43F8-ADCE-76E5DA499837}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
